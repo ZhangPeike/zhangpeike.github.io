@@ -13,7 +13,7 @@ const HeroSection = () => {
           </div>
 
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6">
-            你好，我是 <span className="text-primary">张培可</span>
+            你好，我是 <span className="text-primary">张培科</span>
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground mb-4 leading-relaxed">

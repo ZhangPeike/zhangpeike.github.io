@@ -15,7 +15,7 @@ const Navbar = () => {
           <span className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-primary text-primary-foreground">
             <GraduationCap className="h-4 w-4" />
           </span>
-          <span>张培可</span>
+          <span>张培科</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-6">

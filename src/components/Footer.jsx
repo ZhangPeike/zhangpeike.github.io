@@ -9,7 +9,7 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-2 font-bold text-lg mb-3">
               <span className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-primary text-primary-foreground text-sm">张</span>
-              <span>张培可</span>
+              <span>张培科</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
               关注移动机器人、SLAM、实时系统与嵌入式智能的个人主页。
@@ -50,7 +50,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="mt-8 pt-8 border-t border-border/40 text-center text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} 张培可 · 保留所有权利 · Powered by React & Vite</p>
+          <p>© {new Date().getFullYear()} 张培科 · 保留所有权利 · Powered by React & Vite</p>
         </div>
       </div>
     </footer>

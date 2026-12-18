@@ -1,4 +1,4 @@
-# 张培可 · 个人主页
+# 张培科 · 个人主页
 
 基于 Vite + React + Tailwind + shadcn/ui 的个人学术主页，部署到 <https://zhangpeike.github.io>。
 
@@ -29,7 +29,7 @@ npm run build    # 产物输出到 dist/
 {
   id: "paper-x",
   title: "论文标题",
-  authors: ["张培可", "..."],
+  authors: ["张培科", "..."],
   venue: "会议 / 期刊名",
   year: 2025,
   type: "期刊论文",

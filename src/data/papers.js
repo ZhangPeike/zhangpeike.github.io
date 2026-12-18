@@ -7,7 +7,7 @@ export const publications = [
   {
     id: "paper-1",
     title: "示例论文：面向移动机器人的实时避障方法研究",
-    authors: ["张培可", "李某某", "王某某"],
+    authors: ["张培科", "李某某", "王某某"],
     venue: "某国际会议 / 期刊",
     year: 2025,
     type: "期刊论文",
@@ -19,7 +19,7 @@ export const publications = [
   {
     id: "paper-2",
     title: "示例论文：基于视觉的 SLAM 系统综述",
-    authors: ["张培可"],
+    authors: ["张培科"],
     venue: "某学术会议",
     year: 2024,
     type: "会议论文",
@@ -30,7 +30,7 @@ export const publications = [
   {
     id: "paper-3",
     title: "示例技术报告：嵌入式平台部署实践",
-    authors: ["张培可", "合作者"],
+    authors: ["张培科", "合作者"],
     venue: "技术报告",
     year: 2024,
     type: "技术报告",
