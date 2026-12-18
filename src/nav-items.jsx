@@ -1,8 +1,9 @@
-import { Home, Compass, Cpu, FileText, Wrench } from "lucide-react";
+import { Home, Compass, Cpu, FileText, Wrench, Sigma } from "lucide-react";
 import Index from "./pages/Index.jsx";
 import Research from "./pages/Research.jsx";
 import Projects from "./pages/Projects.jsx";
 import Publications from "./pages/Publications.jsx";
+import Mechanics from "./pages/Mechanics.jsx";
 import Tools from "./pages/Tools.jsx";
 
 export const navItems = [
@@ -29,6 +30,12 @@ export const navItems = [
     to: "/publications",
     icon: <FileText className="h-4 w-4" />,
     page: <Publications />,
+  },
+  {
+    title: "力学",
+    to: "/mechanics",
+    icon: <Sigma className="h-4 w-4" />,
+    page: <Mechanics />,
   },
   {
     title: "工具",
